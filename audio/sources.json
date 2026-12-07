@@ -1,0 +1,46 @@
+{
+  "retrievedAt": "2026-12-04",
+  "purpose": "本机参考复刻，未授予公开发布或商用许可",
+  "files": [
+    {
+      "file": "card.mp3",
+      "source": "https://cards.zenojor.com/audio/card.mp3",
+      "sha256": "1bd6c2f051d23b0832da1bf3554467b36b890a25f8ec1c9027ccb423ffc2ad59"
+    },
+    {
+      "file": "pack-light.mp3",
+      "source": "https://cards.zenojor.com/audio/pack-light.mp3",
+      "sha256": "cd2d9e8f48c9dc4d50209a8cabd18064704e205bdf69511fe9e9fb8361d3d40f"
+    },
+    {
+      "file": "pack-release.mp3",
+      "source": "https://cards.zenojor.com/audio/pack-release.mp3",
+      "sha256": "62bdb53f2f66898c0530df095091e2c905c05979f451205a1f1830efaf857f52"
+    },
+    {
+      "file": "paper-flip.mp3",
+      "source": "https://cards.zenojor.com/audio/paper-flip.mp3",
+      "sha256": "0aa1594fae47fc3afd3de6b3873fd4d5e51efa7c2d7bfb0a676c187e8340cac7"
+    },
+    {
+      "file": "rare-surge.mp3",
+      "source": "https://cards.zenojor.com/audio/rare-surge.mp3",
+      "sha256": "a4418ca48bf0f39189762e00cd0b3175250b6afc4302d3321c831fe784b24895"
+    },
+    {
+      "file": "shuffle.mp3",
+      "source": "https://cards.zenojor.com/audio/shuffle.mp3",
+      "sha256": "ebc6a97962abcfaab09dc14cc0295c0dda2ef2e4191dec2742415227a4aca670"
+    },
+    {
+      "file": "tap.mp3",
+      "source": "https://cards.zenojor.com/audio/tap.mp3",
+      "sha256": "bad66bbe46d93b16270941e01326935e398f0ceb81cc87cdec384ac3e2942ffe"
+    },
+    {
+      "file": "tear.mp3",
+      "source": "https://cards.zenojor.com/audio/tear.mp3",
+      "sha256": "f146af7039272609d5a59247c22ae11658385f25bcab673e4d35e323311310d6"
+    }
+  ]
+}
